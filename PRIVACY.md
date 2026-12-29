@@ -4,7 +4,7 @@
 
 **Play data is your choice.** The game asks once whether it may collect play data. If you say no, it collects none. You can change your answer at any time in Settings, under Game, "Share play data".
 
-**What we collect if you agree.** How far your campaigns get, battle results, the cards, relics and leaders you pick, shop visits, multiplayer match results, play time, the game version and language, your operating system, graphics card and frame rate, and error lines from the game.
+**What we collect if you agree.** How far your campaigns get, battle results, the cards, relics and leaders you pick, shop visits, multiplayer match results, play time, the game version and language, your operating system, graphics card, processor name and number of cores, amount of memory, screen resolution, graphics settings, and how smoothly battles run (frame rate, time spent per frame and the largest number of soldiers in a battle), and error lines from the game. If you agreed in an earlier version whose question did not list these, we do not collect the processor, cores, memory, resolution, graphics settings (other than the quality level when the game starts), frame rate in crowded battles, time per frame or number of soldiers.
 
 **Your Steam name with your play data, only if you agree separately.** The game asks a second question before it adds your Steam name to your play data. If you say yes, your play data is no longer anonymous: the name is linked to what you send and to what you have already shared. You can turn this off in Settings, "Share Steam name". The game then gives you a new random number, so later data is not linked to your name.
 
@@ -26,4 +26,4 @@
 
 **Feedback you send with F8** is separate. It contains what you type, the name you enter if you choose to, a screenshot if you leave it attached, and details about your game and hardware. It goes to a Google Form, and a copy goes to our private board on Notion. Only we can read them.
 
-Last updated: 27 December 2026
+Last updated: 29 December 2026
